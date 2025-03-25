@@ -228,7 +228,7 @@ Heart Rate Zone: Fat Burn Zone
 **Primary Support:**
 ```
 Email: thy.sethasarakvath7547@gmail.com
-GitHub: https://github.com/yourusername/health-tracker/issues
+GitHub: https://github.com/Scar-king/Project-Health-Tracker.git/issues
 ```
 **Emergency Contact:**
 ```
